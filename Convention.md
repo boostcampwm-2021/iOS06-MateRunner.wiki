@@ -1,0 +1,3 @@
+- SwiftLint를 사용한다.
+- 파일명, 변수명에 약자를 사용하지 않는다.
+- Style Share Swift 스타일 가이드([https://github.com/StyleShare/swift-style-guide](https://github.com/StyleShare/swift-style-guide))를 따른다.
