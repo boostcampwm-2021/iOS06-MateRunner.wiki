@@ -50,7 +50,7 @@
 ---------------------------------------
 
 ### 📚 그라운드룰
-[공통]()
+[공통](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/Common)
 
 [GitHub]()
 
