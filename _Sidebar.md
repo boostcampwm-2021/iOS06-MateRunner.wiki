@@ -3,7 +3,6 @@
 
 [기획서]() 
 
-
 [백로그]() 
 
 ---------------------------------------
@@ -54,7 +53,7 @@
 
 [GitHub](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/GitHub)
 
-[코딩 컨벤션]()
+[코딩 컨벤션](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/Convention)
 
 ---------------------------------------
 
