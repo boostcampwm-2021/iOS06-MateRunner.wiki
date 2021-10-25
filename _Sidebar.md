@@ -52,7 +52,7 @@
 ### 📚 그라운드룰
 [공통](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/Common)
 
-[GitHub]()
+[GitHub](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/GitHub)
 
 [코딩 컨벤션]()
 
