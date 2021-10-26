@@ -22,7 +22,7 @@
 <details>
     <summary> 회의록 </summary>
 
-- [00월 00일]()
+- [10월 26일 - 기획 구체화](https://curse-nurse-cbf.notion.site/8e56a851a22b468c82740f8dd430da4b)
 </details>
 <details>
     <summary> 회고록 </summary>
