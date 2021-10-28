@@ -3,7 +3,7 @@
 
 
 ## 팀 소개 👨‍👨‍👧‍👧
-### Apple Garden🍎
+### Apple Garden 🍎
 |S008 김민지|S042 이유진|S044 이정원|S051 전여훈|
 |:-:|:-:|:-:|:-:|
 |<img src="https://avatars.githubusercontent.com/u/48787170?v=4" width=150>|<img src="https://avatars.githubusercontent.com/u/41044154?v=4" width=150>|<img src="https://avatars.githubusercontent.com/u/77449223?v=4" width=150>|<img src="https://avatars.githubusercontent.com/u/46087477?v=4" width=150>|
