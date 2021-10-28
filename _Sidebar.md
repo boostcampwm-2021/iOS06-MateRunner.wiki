@@ -23,7 +23,7 @@
     <summary> 회의록 </summary>
 
 - [10월 26일 - 기획 구체화](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/10%EC%9B%94-26%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D---%EA%B8%B0%ED%9A%8D-%EA%B5%AC%EC%B2%B4%ED%99%94)
-- [10월 28일 - 기획 마무리](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/10월-28일---기획-구체화)
+- [10월 28일 - 기획 마무리](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/10월-28일---기획-마무리)
 </details>
 <details>
     <summary> 회고록 </summary>
