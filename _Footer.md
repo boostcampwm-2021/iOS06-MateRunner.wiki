@@ -1,1 +1,1 @@
-### Copyright © 2021 Mate Runner &emsp; [<img src="https://camo.githubusercontent.com/11406e7ae7d4716fcc586cddf450451576d71bef/68747470733a2f2f696d6167652e666c617469636f6e2e636f6d2f69636f6e732f7376672f32352f32353233312e737667" width="20">](https://github.com/boostcampwm-2021/iOS06-MateRunner)
+### Copyright © 2021 Mate Runner &emsp; 
