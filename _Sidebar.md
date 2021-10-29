@@ -1,7 +1,7 @@
 # [Home](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki)
-### 📄 기획서 & 백로그
+### 📄 프로토타입 & 백로그
 
-[기획서]() 
+[프로토타입](https://bit.ly/3nVX6gX) 
 
 [백로그](https://accurate-magnolia-19f.notion.site/1b244af26f4845dda80c38535b56c284) 
 
