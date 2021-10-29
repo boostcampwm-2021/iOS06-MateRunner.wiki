@@ -1,7 +1,5 @@
 # [Home](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki)
-### 📄 프로토타입 & 백로그
-
-[프로토타입](https://www.figma.com/proto/85rNraYks4gdEQ6hB6jyDz/Mate-Runner?page-id=0%3A1&node-id=25%3A2990&viewport=241%2C48%2C0.13&scaling=scale-down&starting-point-node-id=25%3A2990&show-proto-sidebar=1) 
+### 📄 백로그
 
 [백로그](https://accurate-magnolia-19f.notion.site/1b244af26f4845dda80c38535b56c284) 
 
