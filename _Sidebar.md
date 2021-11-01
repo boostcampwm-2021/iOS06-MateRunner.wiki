@@ -18,6 +18,14 @@
 </details>
 
 <details>
+    <summary> 회의록 </summary>
+
+- [10월 26일 - 기획 구체화](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/10%EC%9B%94-26%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D---%EA%B8%B0%ED%9A%8D-%EA%B5%AC%EC%B2%B4%ED%99%94)
+- [10월 28일 - 기획 마무리](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/10%EC%9B%94-28%EC%9D%BC---%EA%B8%B0%ED%9A%8D-%EB%A7%88%EB%AC%B4%EB%A6%AC)
+
+</details>
+
+<details>
     <summary> 스프린트 계획 회의록 </summary>
 
 - [2주차 스프린트 회의](https://accurate-magnolia-19f.notion.site/Week2-da81e51d7cfa4ba8b78ec3194a92ea3f)
