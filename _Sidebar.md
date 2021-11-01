@@ -18,17 +18,6 @@
 </details>
 
 <details>
-    <summary> 데일리 스크럼 </summary>
-
-- [1주차](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [2주차]()
-- [3주차]()
-- [4주차]()
-- [5주차]()
-- [6주차]()
-</details>
-
-<details>
     <summary> 스프린트 계획 회의록 </summary>
 
 - [2주차 스프린트 회의](https://accurate-magnolia-19f.notion.site/Week2-da81e51d7cfa4ba8b78ec3194a92ea3f)
