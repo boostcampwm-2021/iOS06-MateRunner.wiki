@@ -71,7 +71,7 @@
 
 [설계 & 구현]()
 
-[기술 공유]()
+[기술 공유](https://docs.google.com/presentation/d/1dXJAPy-A2QvXohVP_KmENy0ugpxFkjdMLWcLbHZcdM8/edit#slide=id.p)
 
 ---------------------------------------
 
