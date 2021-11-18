@@ -77,6 +77,17 @@
 
 ---------------------------------------
 
-### 🛠 기타
+### 🗣 발표
+[기획 발표](https://docs.google.com/presentation/d/12QMIeYws0U76n912z7RuWw5Gk3ac5Uex-8o6X7frqt0/edit#slide=id.gfcad6fa015_4_24)
 
-[Title]()
+[2주차 데모 발표](https://docs.google.com/presentation/d/1qcVDhCiAHX9v4FjBkIPMe9Hp_QEMe__6K7r_lOca0xg/edit#slide=id.g1003b418c05_2_23)
+
+[3주차 데모 발표](https://docs.google.com/presentation/d/1q2OrObKnmOJJG9q96NcOCJrIZ6d4Qve9K0ep8xrlSKs/edit#slide=id.p)
+
+[4주차 데모 발표](https://docs.google.com/presentation/d/1BbFu7IF9H0ZyZNpPdNyOHEwu3wk3ocbJHtnMIF2_GEk/edit#slide=id.g100fcd8e92c_2_10)
+
+[5주차 데모 발표]()
+
+[최종 발표]()
+
+---------------------------------------
