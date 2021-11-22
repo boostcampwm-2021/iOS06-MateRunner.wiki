@@ -31,6 +31,7 @@
 - [2주차 스프린트 회의](https://accurate-magnolia-19f.notion.site/Week2-da81e51d7cfa4ba8b78ec3194a92ea3f)
 - [3주차 스프린트 회의](https://accurate-magnolia-19f.notion.site/Week3-8df70a8da09843dcb4be5edd91fe950f)
 - [4주차 스프린트 회의](https://accurate-magnolia-19f.notion.site/Week4-8c8152ebabeb44318cdc3c036f34214a)
+- [5주차 스프린트 회의](https://accurate-magnolia-19f.notion.site/Week5-c5b46000774a4dee91465bf056704cb5)
 
 </details>
 
