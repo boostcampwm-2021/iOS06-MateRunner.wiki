@@ -87,7 +87,7 @@
 
 [4주차 데모 발표](https://docs.google.com/presentation/d/1BbFu7IF9H0ZyZNpPdNyOHEwu3wk3ocbJHtnMIF2_GEk/edit#slide=id.g100fcd8e92c_2_10)
 
-[5주차 데모 발표]()
+[5주차 데모 발표](https://docs.google.com/presentation/d/106X4yT4IR-BW4tJ0bCOClYCRPfZlMjhWzRRM66zv5hA/edit?usp=sharing)
 
 [최종 발표]()
 
