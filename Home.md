@@ -1,5 +1,9 @@
 # Mate Runner
-함께 달리는 즐거움, 메이트 러너 🏃‍♂️🏃‍♀️
+<img height="250" src="https://user-images.githubusercontent.com/41044154/139385796-bbbcb2d1-0f0b-48ea-a904-3de25813ae89.png"></img>
+
+
+> **_함께 달리는 즐거움 🏃‍♂️🏃‍♀️, Mate Runner_** <br/><br/>
+> **개발기간: 2021.10 ~ 2021.12**
 
 
 ## 팀 소개 👨‍👨‍👧‍👧
@@ -10,17 +14,43 @@
 |[@mingd1023](https://github.com/mingd1023)|[@lee-yujinn](https://github.com/lee-yujinn)|[@devJungwonLee](https://github.com/devjungwonlee)|[@jeonyeohun](https://github.com/jeonyeohun)|
 
 
-
-
-
-
-
 ## 그라운드룰 📚
 
 - [공통](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/Common)
 - [GitHub](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/GitHub)
 - [코딩 컨벤션](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/Convention)
 
+
+
+## 릴리즈 히스토리 🚀
+- [v0.1.0 (2021.11.11)](https://jeonyeohun.github.io/)
+- [v0.4.0 (2021.11.18)](https://jeonyeohun.github.io/)
+- [v0.8.0 (2021.11.25)](https://jeonyeohun.github.io/)
+- [v1.0.0 (2021.12.2)](https://jeonyeohun.github.io/)
+
+
+## 주차별 데모 발표 & 기술공유 세션 📣
+- [1주차: 기획 발표](https://docs.google.com/presentation/d/12QMIeYws0U76n912z7RuWw5Gk3ac5Uex-8o6X7frqt0/edit#slide=id.p)
+- [2주차: 기능 발표, 고민한 것들 - MapKit, Clean Architecture, RxSwift, Firebase Firestore](https://docs.google.com/presentation/d/1qcVDhCiAHX9v4FjBkIPMe9Hp_QEMe__6K7r_lOca0xg/edit#slide=id.g1003b418c05_1_14)
+- [3주차: 기능 발표, 고민한 것들 - 코디네이터 패턴, Core Motion, 뷰 컨트롤러 재사용, Firebase Cloud Message](https://docs.google.com/presentation/d/1q2OrObKnmOJJG9q96NcOCJrIZ6d4Qve9K0ep8xrlSKs/edit#slide=id.g100fcd8e92c_0_0)
+- [3주차: 기술 공유 - RxTest로 리액티브 코드 테스팅하기, FCM으로 Remote Push Notification 환경 만들기](https://docs.google.com/presentation/d/1dXJAPy-A2QvXohVP_KmENy0ugpxFkjdMLWcLbHZcdM8/edit#slide=id.p)
+- [4주차: 기능 발표](https://docs.google.com/presentation/d/1BbFu7IF9H0ZyZNpPdNyOHEwu3wk3ocbJHtnMIF2_GEk/edit#slide=id.p)
+- [5주차: 기능 발표](https://docs.google.com/presentation/d/106X4yT4IR-BW4tJ0bCOClYCRPfZlMjhWzRRM66zv5hA/edit)
+- [6주차: 최종 발표]()
+
+## 우리 팀의 기술 포스트 💆🏻‍♂️
+- [아키텍쳐 구성하기: MVVM-C + Clean Architecture + RxSwift]()
+- [Coordinator: 어떤 화면에서든 초대장을 받게 하기]()
+- [Core Motion & Core Location: 사용자의 현재 위치, 뛴 거리와 칼로리 계산하기]()
+- [상속과 공통 UI 분리: 뷰와 뷰컨트롤러를 최대한 재사용 해보자]()
+- [이미지 캐싱: 메모리 캐싱, 디스크 캐싱, Etag를 이용한 서버-로컬 이미지 동기화]()
+- [Calendar: 라이브러리 없이 달력 구현하기]()
+- [RxTest: 낙장불입.. 이슈 50개 등록하고 우당탕탕 단위 테스트 하기]()
+- [Firestore REST API + Codable: Firestore SDK에서 REST API로]()
+- [Firebase Realtime Database: 실시간 달리기 구현하기]()
+- [Firebase Cloud Message: 리모트 푸시 알림 도입기]()
+- [Firebase Auth: 애플 로그인 적용기]()
+-> 새로운 페이지를 만들어서 작성해주신 뒤 링크를 걸어주시고, 더 공유하고 싶은 내용이 있으면 추가해주세요!
 
 
 
