@@ -38,7 +38,7 @@
 - [5주차: 기능 발표](https://docs.google.com/presentation/d/106X4yT4IR-BW4tJ0bCOClYCRPfZlMjhWzRRM66zv5hA/edit)
 - [6주차: 최종 발표]()
 
-## 우리 팀의 기술 포스트 💆🏻‍♂️
+## 우리 팀의 기술 포스트 (작성중) 💆🏻‍♂️
 - [아키텍쳐 구성하기: MVVM-C + Clean Architecture + RxSwift](https://jeonyeohun.tistory.com/305)
 - [Coordinator: 어떤 화면에서든 초대장을 받게 하기]()
 - [Core Motion & Core Location: 사용자의 현재 위치, 뛴 거리와 칼로리 계산하기]()
