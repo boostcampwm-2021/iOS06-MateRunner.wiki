@@ -43,7 +43,7 @@
 - [3주차](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/Sprint3-%ED%9A%8C%EA%B3%A0)
 - [4주차](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/BBus-X-Mate-Runner-%ED%95%A9%EB%8F%99-%ED%9A%8C%EA%B3%A0)
 - [5주차](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/Sprint5-%ED%9A%8C%EA%B3%A0)
-- [6주차]()
+- [6주차](https://github.com/boostcampwm-2021/iOS06-MateRunner/wiki/Sprint6--%ED%9A%8C%EA%B3%A0)
 
 </details>
 
