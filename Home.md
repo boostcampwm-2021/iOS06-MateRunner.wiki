@@ -45,12 +45,12 @@
 - [Core Motion & Core Location: 사용자의 현재 위치, 뛴 거리와 칼로리 계산하기]()
 - [상속과 공통 UI 분리: 뷰와 뷰컨트롤러를 최대한 재사용 해보자]()
 - [이미지 캐싱: 메모리 캐싱, 디스크 캐싱, Etag를 이용한 서버-로컬 이미지 동기화(작성중)](https://jeonyeohun.tistory.com/311)
-- [외부 라이브러리 없이 달력 구현하기](https://horn-holly-d38.notion.site/3f4e1accddb3452faa9b6836a7a55929)
+- [외부 라이브러리 없이 달력 구현하기(완료)](https://horn-holly-d38.notion.site/3f4e1accddb3452faa9b6836a7a55929)
 - [RxTest: 낙장불입.. 이슈 50개 등록하고 우당탕탕 단위 테스트 하기(작성중)](https://jeonyeohun.tistory.com/312)
 - [Firestore REST API + Codable: Firestore SDK에서 REST API로(작성중)]()
 - [Firebase Realtime Database: 실시간 달리기 구현하기]()
 - [Firebase Cloud Message: 리모트 푸시 알림 도입기(완료)](https://accurate-magnolia-19f.notion.site/Firebase-Cloud-Message-e93fa6abd5254265a4a4255825d3681f)
-- [Apple로 로그인 (Sign in with Apple) 적용기](https://horn-holly-d38.notion.site/Mate-Runner-Apple-Login-138dcc5438a844c3a067402a2f8ac7ec)
+- [Apple로 로그인 (Sign in with Apple) 적용기(완료)](https://horn-holly-d38.notion.site/Mate-Runner-Apple-Login-138dcc5438a844c3a067402a2f8ac7ec)
 
 
 -> 새로운 페이지를 만들어서 작성해주신 뒤 링크를 걸어주시고, 더 공유하고 싶은 내용이 있으면 추가해주세요!
