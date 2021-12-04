@@ -40,7 +40,7 @@
 
 ## 우리 팀의 기술 포스트 (작성중) 💆🏻‍♂️
 - [아키텍쳐 구성하기: MVVM + Clean Architecture + RxSwift(완료)](https://jeonyeohun.tistory.com/305)
-- [아키텍쳐 구성하기: Coordinator의 도입(완료)](https://jeonyeohun.tistory.com/310)
+- [아키텍쳐 구성하기: 코디네이터 패턴 적용기(완료)](https://jeonyeohun.tistory.com/310)
 - [Coordinator: 모든 화면에서 초대장을 받고 달리기 시작하기, 심지어 앱이 꺼져있어도!(완료)](https://jeonyeohun.tistory.com/314)
 - [Core Motion & Core Location: 사용자의 현재 위치, 뛴 거리와 칼로리 계산하기]()
 - [상속과 공통 UI 분리: 뷰와 뷰컨트롤러를 최대한 재사용 해보자]()
