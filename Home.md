@@ -46,7 +46,7 @@
 - [Custom View와 상속을 통한 View, ViewController의 재사용(작성중)](https://horn-holly-d38.notion.site/Custom-View-View-ViewController-ada788fa7d644cdeb2813446cb438087)
 - [이미지 캐싱: 메모리 캐싱, 디스크 캐싱, Etag를 이용한 서버-로컬 이미지 동기화(완료)](https://jeonyeohun.tistory.com/311)
 - [외부 라이브러리 없이 달력 구현하기(완료)](https://horn-holly-d38.notion.site/3f4e1accddb3452faa9b6836a7a55929)
-- [RxTest: 낙장불입.. 이슈 50개 등록하고 우당탕탕 단위 테스트 하기(작성중)](https://jeonyeohun.tistory.com/312)
+- [RxTest: 낙장불입.. 이슈 50개 등록하고 우당탕탕 단위 테스트 하기(완료)](https://jeonyeohun.tistory.com/312)
 - [Firestore REST API + Codable: Firestore SDK에서 REST API로(작성중)]()
 - [Firebase Realtime Database: 실시간 달리기 구현하기]()
 - [Firebase Cloud Message: 리모트 푸시 알림 도입기(완료)](https://accurate-magnolia-19f.notion.site/Firebase-Cloud-Message-e93fa6abd5254265a4a4255825d3681f)
