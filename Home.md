@@ -43,7 +43,7 @@
 - [아키텍쳐 구성하기: 코디네이터 패턴 적용기(완료)](https://jeonyeohun.tistory.com/310)
 - [Coordinator: 모든 화면에서 초대장을 받고 달리기 시작하기, 심지어 앱이 꺼져있어도!(완료)](https://jeonyeohun.tistory.com/314)
 - [Core Motion & Core Location: 사용자의 현재 위치, 뛴 거리와 칼로리 계산하기(완료)](https://vagabond-tree-4b9.notion.site/e2eb7cdc7f45409d98e1b629b7b5b9cc)
-- [Custom View와 상속을 통한 View, ViewController의 재사용(작성중)(https://horn-holly-d38.notion.site/Custom-View-View-ViewController-ada788fa7d644cdeb2813446cb438087)
+- [Custom View와 상속을 통한 View, ViewController의 재사용(작성중)](https://horn-holly-d38.notion.site/Custom-View-View-ViewController-ada788fa7d644cdeb2813446cb438087)
 - [이미지 캐싱: 메모리 캐싱, 디스크 캐싱, Etag를 이용한 서버-로컬 이미지 동기화(완료)](https://jeonyeohun.tistory.com/311)
 - [외부 라이브러리 없이 달력 구현하기(완료)](https://horn-holly-d38.notion.site/3f4e1accddb3452faa9b6836a7a55929)
 - [RxTest: 낙장불입.. 이슈 50개 등록하고 우당탕탕 단위 테스트 하기(작성중)](https://jeonyeohun.tistory.com/312)
