@@ -36,7 +36,7 @@
 - [3주차: 기술 공유 - RxTest로 리액티브 코드 테스팅하기, FCM으로 Remote Push Notification 환경 만들기](https://docs.google.com/presentation/d/1dXJAPy-A2QvXohVP_KmENy0ugpxFkjdMLWcLbHZcdM8/edit#slide=id.p)
 - [4주차: 기능 발표](https://docs.google.com/presentation/d/1BbFu7IF9H0ZyZNpPdNyOHEwu3wk3ocbJHtnMIF2_GEk/edit#slide=id.p)
 - [5주차: 기능 발표](https://docs.google.com/presentation/d/106X4yT4IR-BW4tJ0bCOClYCRPfZlMjhWzRRM66zv5hA/edit)
-- [6주차: 최종 발표]()
+- [6주차: 최종 발표](https://docs.google.com/presentation/d/1DcUVAIjBiE7qqVfj1K3ChXrFa4RatgwKbbTkOKD1LYU/edit#slide=id.p)
 
 ## 우리 팀의 기술 포스트 💆🏻‍♂️
 - [아키텍쳐 구성하기: MVVM + Clean Architecture + RxSwift](https://jeonyeohun.tistory.com/305)
