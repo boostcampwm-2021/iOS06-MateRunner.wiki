@@ -43,14 +43,14 @@
 - [아키텍쳐 구성하기: 코디네이터 패턴 적용기](https://jeonyeohun.tistory.com/310)
 - [Coordinator: 모든 화면에서 초대장을 받고 달리기 시작하기, 심지어 앱이 꺼져있어도!](https://jeonyeohun.tistory.com/314)
 - [Core Motion & Core Location: 사용자의 현재 위치, 뛴 거리와 칼로리 계산하기](https://vagabond-tree-4b9.notion.site/e2eb7cdc7f45409d98e1b629b7b5b9cc)
-- [Custom View와 상속을 통한 View, ViewController의 재사용](https://horn-holly-d38.notion.site/Custom-View-View-ViewController-ada788fa7d644cdeb2813446cb438087)
+- [Custom View와 상속을 통한 View, ViewController의 재사용](https://devjungwonlee.notion.site/Custom-View-View-ViewController-ada788fa7d644cdeb2813446cb438087)
 - [이미지 캐싱: 메모리 캐싱, 디스크 캐싱, Etag를 이용한 서버-로컬 이미지 동기화](https://jeonyeohun.tistory.com/311)
-- [외부 라이브러리 없이 달력 구현하기](https://horn-holly-d38.notion.site/3f4e1accddb3452faa9b6836a7a55929)
+- [외부 라이브러리 없이 달력 구현하기](https://devjungwonlee.notion.site/3f4e1accddb3452faa9b6836a7a55929)
 - [RxTest: 낙장불입.. 이슈 44개 등록하고 우당탕탕 단위 테스트 하기](https://jeonyeohun.tistory.com/312)
 - [Firestore REST API + Codable: Firestore SDK에서 REST API로](https://jeonyeohun.tistory.com/315)
 - [Firebase Realtime Database: 실시간 달리기 구현하기](https://accurate-magnolia-19f.notion.site/Firebase-Realtime-Database-245699c8076947419bd2dd08ba98e7aa)
 - [Firebase Cloud Message: 리모트 푸시 알림 도입기](https://accurate-magnolia-19f.notion.site/Firebase-Cloud-Message-e93fa6abd5254265a4a4255825d3681f)
-- [Apple로 로그인 (Sign in with Apple) 적용기](https://horn-holly-d38.notion.site/Mate-Runner-Apple-Login-138dcc5438a844c3a067402a2f8ac7ec)
+- [Apple로 로그인 (Sign in with Apple) 적용기](https://devjungwonlee.notion.site/Mate-Runner-Apple-Login-138dcc5438a844c3a067402a2f8ac7ec)
 
 
 
